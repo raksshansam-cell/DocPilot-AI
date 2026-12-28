@@ -1,0 +1,9 @@
+
+# Preserve binary document integrity
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.docx binary
+*.pptx binary
+*.xlsx binary

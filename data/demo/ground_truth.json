@@ -1,0 +1,331 @@
+{
+  "dataset_version": "1.0.0",
+  "documents": [
+    {
+      "filename": "invoice_01_northstar_cloud.pdf",
+      "category": "invoice",
+      "is_scanned": false,
+      "expected_fields": {
+        "invoice_number": "INV-2026-1042",
+        "vendor_name": "Northstar Cloud Systems Inc.",
+        "customer_name": "Apex Retail Holdings LLC",
+        "invoice_date": "2026-10-01",
+        "due_date": "2026-10-31",
+        "subtotal": "3500.00",
+        "tax": "280.00",
+        "total": "3780.00",
+        "currency": "USD"
+      },
+      "expected_tables": [
+        [
+          [
+            "Description",
+            "Quantity",
+            "Unit Price",
+            "Amount"
+          ],
+          [
+            "Managed Kubernetes Cluster",
+            "2",
+            "1200.00",
+            "2400.00"
+          ],
+          [
+            "Object Storage Tier (TB)",
+            "10",
+            "45.00",
+            "450.00"
+          ],
+          [
+            "24/7 Enterprise Support",
+            "1",
+            "650.00",
+            "650.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "filename": "invoice_02_bluecrest_logistics.pdf",
+      "category": "invoice",
+      "is_scanned": false,
+      "expected_fields": {
+        "invoice_number": "BC-88219",
+        "vendor_name": "BlueCrest Logistics Ltd.",
+        "customer_name": "Meridian BioLabs Corp.",
+        "invoice_date": "2026-11-05",
+        "due_date": "2026-12-05",
+        "subtotal": "3000.00",
+        "tax": "600.00",
+        "total": "3600.00",
+        "currency": "EUR"
+      },
+      "expected_tables": [
+        [
+          [
+            "Description",
+            "Quantity",
+            "Unit Price",
+            "Amount"
+          ],
+          [
+            "Cold-Chain Air Freight",
+            "3",
+            "900.00",
+            "2700.00"
+          ],
+          [
+            "Customs Brokerage Fee",
+            "1",
+            "300.00",
+            "300.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "filename": "invoice_03_scanned_veridian.pdf",
+      "category": "invoice",
+      "is_scanned": true,
+      "expected_ocr_text": "VERIDIAN INDUSTRIAL SUPPLY\nINVOICE: VRD-2026-771\nBill To: Summit Manufacturing Co.\nInvoice Date: 2026-09-15\nDue Date: 2026-10-15\nCurrency: USD\nItem: Precision Bearing Kit   Qty: 5   Unit: 120.00   Amount: 600.00\nItem: Hydraulic Seal Pack     Qty: 4   Unit: 50.00    Amount: 200.00\nSubtotal: 800.00\nTax: 64.00\nTotal: 864.00",
+      "expected_fields": {
+        "invoice_number": "VRD-2026-771",
+        "vendor_name": "VERIDIAN INDUSTRIAL SUPPLY",
+        "customer_name": "Summit Manufacturing Co.",
+        "invoice_date": "2026-09-15",
+        "due_date": "2026-10-15",
+        "subtotal": "800.00",
+        "tax": "64.00",
+        "total": "864.00",
+        "currency": "USD"
+      },
+      "expected_tables": []
+    },
+    {
+      "filename": "scanned_receipt_note.png",
+      "category": "invoice",
+      "is_scanned": true,
+      "expected_ocr_text": "PURCHASE RECEIPT - CASCADE OFFICE DEPOT\nReceipt ID: RCP-9941\nDate: 2026-10-12\nErgonomic Desk Chair x 2 = 540.00 USD\nUSB-C Docking Station x 1 = 160.00 USD\nTotal Paid: 700.00 USD",
+      "expected_fields": {
+        "invoice_number": "RCP-9941",
+        "vendor_name": "CASCADE OFFICE DEPOT",
+        "invoice_date": "2026-10-12",
+        "total": "700.00",
+        "currency": "USD"
+      },
+      "expected_tables": []
+    },
+    {
+      "filename": "resume_elena_vance.docx",
+      "category": "resume",
+      "is_scanned": false,
+      "expected_fields": {
+        "candidate_name": "Elena Vance",
+        "contact_fields": "elena.vance@example.org",
+        "education": "M.S. in Computer Science, Pacific Northwest University (2021)",
+        "technical_skills": "Python, FastAPI, TypeScript, React, PyTorch, SQLite, Docker",
+        "work_experience": "Senior ML Engineer, Silverline Analytics (2022 - Present)",
+        "certifications": "AWS Certified Machine Learning - Specialty",
+        "projects": "OpenTableParser: Automated financial table extraction pipeline"
+      },
+      "expected_tables": []
+    },
+    {
+      "filename": "contract_horizon_msa.pdf",
+      "category": "contract",
+      "is_scanned": false,
+      "expected_fields": {
+        "parties": "Horizon Robotics Inc. and Harborview Logistics",
+        "agreement_date": "2026-01-10",
+        "effective_date": "2026-02-01",
+        "expiration_date": "2028-01-31",
+        "payment_terms": "Net 30 days from invoice date, 15,000 USD monthly retainer",
+        "obligations": "Maintain 99.9% platform uptime and deliver monthly telemetry audits",
+        "renewal_and_termination_clauses": "Auto-renews annually unless written notice is provided 60 days prior to expiration"
+      },
+      "expected_tables": []
+    },
+    {
+      "filename": "financial_report_q4_solaris.pdf",
+      "category": "financial_report",
+      "is_scanned": false,
+      "expected_fields": {
+        "reporting_period": "Q4 2026",
+        "revenue": "12400000",
+        "expenses": "8900000",
+        "profit": "3500000",
+        "financial_metrics": "Operating Margin 28.2%",
+        "currency": "USD"
+      },
+      "expected_tables": [
+        [
+          [
+            "Metric",
+            "Q4 2026 (USD)",
+            "Q4 2025 (USD)"
+          ],
+          [
+            "Revenue",
+            "12400000",
+            "10800000"
+          ],
+          [
+            "Expenses",
+            "8900000",
+            "8100000"
+          ],
+          [
+            "Net Profit",
+            "3500000",
+            "2700000"
+          ],
+          [
+            "Operating Margin",
+            "28.2%",
+            "25.0%"
+          ]
+        ]
+      ]
+    },
+    {
+      "filename": "technical_report_turbine_v2.pdf",
+      "category": "technical_report",
+      "is_scanned": false,
+      "expected_fields": {
+        "title": "Acoustic Vibration Analysis of Wind Turbine Gearbox V2",
+        "objectives": "Evaluate bearing wear signatures under variable wind loads.",
+        "methodology": "Collected 10 kHz accelerometer telemetry across 48 operating hours using FFT spectral analysis.",
+        "findings": "Harmonic peaks at 420 Hz correlated with early stage outer-race pitting.",
+        "recommendations": "Deploy continuous edge vibration alerts and schedule lubrication inspection every 90 days."
+      },
+      "expected_tables": []
+    },
+    {
+      "filename": "purchase_order_aurora_4419.xlsx",
+      "category": "purchase_order",
+      "is_scanned": false,
+      "expected_fields": {
+        "order_number": "PO-2026-4419",
+        "supplier": "Aurora Semiconductor Supply",
+        "buyer": "Kestrel Hardware Labs",
+        "order_date": "2026-10-20",
+        "total_amount": "4250.00"
+      },
+      "expected_tables": [
+        [
+          [
+            "PURCHASE ORDER",
+            "PO-2026-4419",
+            "",
+            ""
+          ],
+          [
+            "Supplier",
+            "Aurora Semiconductor Supply",
+            "Buyer",
+            "Kestrel Hardware Labs"
+          ],
+          [
+            "Order Date",
+            "2026-10-20",
+            "Total Amount",
+            "4250.00"
+          ],
+          [
+            "Item",
+            "Quantity",
+            "Unit Price",
+            "Line Total"
+          ],
+          [
+            "ARM Cortex-M7 MCU",
+            100,
+            22.5,
+            2250.0
+          ],
+          [
+            "Industrial Temp Sensor",
+            200,
+            10.0,
+            2000.0
+          ]
+        ]
+      ]
+    },
+    {
+      "filename": "complex_tables_benchmark.pdf",
+      "category": "technical_report",
+      "is_scanned": false,
+      "expected_fields": {
+        "title": "Regional Fulfillment & Shipment Summary"
+      },
+      "expected_tables": [
+        [
+          [
+            "Region",
+            "Warehouse",
+            "SKU Count",
+            "Fill Rate",
+            "Backorders"
+          ],
+          [
+            "North",
+            "WH-SEA-01",
+            "1420",
+            "98.4%",
+            "12"
+          ],
+          [
+            "South",
+            "WH-DAL-02",
+            "1180",
+            "96.9%",
+            "27"
+          ],
+          [
+            "East",
+            "WH-BOS-03",
+            "1650",
+            "99.1%",
+            "6"
+          ]
+        ],
+        [
+          [
+            "Quarter",
+            "Inbound Shipments",
+            "Outbound Shipments",
+            "Damage Rate"
+          ],
+          [
+            "Q1",
+            "410",
+            "398",
+            "0.3%"
+          ],
+          [
+            "Q2",
+            "445",
+            "432",
+            "0.2%"
+          ],
+          [
+            "Q3",
+            "490",
+            "481",
+            "0.2%"
+          ]
+        ]
+      ]
+    },
+    {
+      "filename": "quarterly_ops_deck.pptx",
+      "category": "technical_report",
+      "is_scanned": false,
+      "expected_fields": {
+        "title": "Q4 Operations Intelligence Review"
+      },
+      "expected_tables": []
+    }
+  ]
+}
